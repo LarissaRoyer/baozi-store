@@ -67,7 +67,7 @@ Console do banco H2: `http://localhost:8080/h2-console`
 
 ```json
 POST /clientes
-{ "nome": "Larissa5274854", "clienteDesde": "2026-11-23" }
+{ "nome": "Larissa5274854" }
 
 POST /produtos
 { "nome": "Baozi de Carne de Porco", "preco": 6.50, "estoque": true }
